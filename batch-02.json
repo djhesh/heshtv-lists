@@ -1,0 +1,43 @@
+{
+  "batch": 2,
+  "date": "2026-12-31",
+  "rolloutDay": 1,
+  "movies": [
+    {
+      "title": "The Godfather",
+      "year": 1972,
+      "tmdbId": 238
+    },
+    {
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "tmdbId": 278
+    },
+    {
+      "title": "Goodfellas",
+      "year": 1990,
+      "tmdbId": 769
+    }
+  ],
+  "kids": [
+    {
+      "title": "The Lion King",
+      "year": 1994,
+      "tmdbId": 8587
+    },
+    {
+      "title": "Toy Story",
+      "year": 1995,
+      "tmdbId": 862
+    }
+  ],
+  "series": [
+    {
+      "title": "Chernobyl",
+      "year": 2019,
+      "tvdbId": 360893,
+      "season": 1
+    }
+  ],
+  "purpose": "Capped day-one metadata selection for staged review. Revises the larger batch-01 selection into a maximum of five films and one short series; pending titles in batch-01 remain eligible for future days. No media or download links."
+}
